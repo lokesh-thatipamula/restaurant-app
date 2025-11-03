@@ -4,3 +4,21 @@ nav {
   justify-content: space-between;
   align-items: center;
 }
+
+.d-flex {
+  display: flex;
+  align-items: center;
+}
+
+.count {
+  margin-left: 5px;
+  font-size: 20px;
+  color: #fff;
+  background-color: orangered;
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

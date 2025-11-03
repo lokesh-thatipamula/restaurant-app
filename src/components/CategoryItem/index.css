@@ -4,6 +4,12 @@
   background-color: transparent;
 }
 
+.each-category {
+  min-width: 170px;
+  margin: 0 15px 0 15px;
+  text-align: center;
+}
+
 .color-orange {
   color: orange;
   text-decoration: orange underline;

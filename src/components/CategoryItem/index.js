@@ -9,7 +9,7 @@ const CategoryItem = props => {
   }
 
   return (
-    <li>
+    <li className="each-category">
       <button
         className={
           menuCategory === selectedCategory
